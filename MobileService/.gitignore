@@ -1,0 +1,21 @@
+#Maven
+/target/
+
+#Eclipse
+/bin/
+/.settings/
+.classpath
+.project
+
+#Logs
+*.logs
+
+#Compiled Java files
+*.class
+
+#Intellij
+.idea/
+*.iml
+
+#VS Code
+.vscode/
