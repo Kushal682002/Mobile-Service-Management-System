@@ -1,21 +1,22 @@
-#Maven
+# Maven
 /target/
 
-#Eclipse
+# Eclipse
 /bin/
 /.settings/
 .classpath
 .project
 
-#Logs
-*.logs
+# Logs
+*.log
 
-#Compiled Java files
+# Compiled Java files
 *.class
 
-#Intellij
+# IDE files
 .idea/
 *.iml
-
-#VS Code
 .vscode/
+
+# Generated reports
+*.json
